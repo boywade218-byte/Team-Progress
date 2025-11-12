@@ -1,0 +1,187 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    line-height: 1.7;
+}
+
+header {
+    background-image: url('Asset/photo/455e5cc8-5c06-44b8-8149-e753ef76d4b0.jpeg');
+    padding: 4%;
+    padding-bottom: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.5em;
+    color: rgb(5, 2, 48);
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+}
+
+.menu li {
+    position: relative;
+    margin-left: 20px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: aliceblue;
+    padding: 10px 15px;
+    transition: color 0..3s ease;
+}
+.menu li a:hover{
+    color: #f36c24;
+}
+
+.one {
+    color: white;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top: 300px;
+    margin-bottom: 10px;
+}
+
+.las {
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    font-size: 1.3em;
+}
+#ten {
+    margin-top: 50px;
+}
+
+.bobi {
+    display: block;
+    grid-template-columns: repeat(1,5fr);
+    gap: 30px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+    margin-right: 20px;
+}
+
+.padi {
+    text-align: center;
+    margin-bottom: 20px;  
+}
+
+.padi img {
+    width: 85%;
+    height: auto;
+    border-radius: 2px;
+}
+
+.dre {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.dre a {
+    color: rgb(67, 140, 224);
+    margin-left: 5px;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.dre a:hover {
+    color: rgb(29, 26, 26);
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 10px;
+}
+
+p {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(134, 130, 130);
+    margin-bottom: 10px;
+}
+
+.riot {
+    background-color: hsl(202, 95%, 47%);
+    color: whitesmoke; 
+    padding: 7px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.bottom {
+    background-color: black;
+    bottom: 0;
+    box-shadow: 2px 4px 8px rgba(196, 9, 9, 0.849);
+}
+
+.bg {
+    display: flex;
+    justify-content: space-around;
+}
+
+.haeis {
+    margin-top: 10px;
+}
+
+.haeis a {
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.4em;
+    text-decoration: underline 3px solid red;
+    cursor: default;
+}
+
+.haeis li {
+    list-style: none;
+    position: sticky;
+    }
+
+.haeis li a {
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: none;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.testo {
+    background-color: white;
+    border: 1px solid red;
+    width: 150px;
+    height: 30px;
+    border-radius: 3px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.tn {
+    background-color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: red;
+    border: none;
+    width: 80px;
+    height: 30px;
+    border-radius: 2px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+a img {
+    width: 40px;
+    height: 30px;
+    border-radius: 40px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
